@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@repo/app1/*": ["../apps/app1/src/*"],
+      "@repo/app2/*": ["../apps/app2/src/*"],
+      "@repo/core/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src/**/*"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@repo/root",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "build": "pnpm -r typecheck && vite build"
+  },
+  "packageManager": "pnpm@10.20.0",
+  "dependencies": {
+    "@tanstack/react-router": "^1.134.12",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tanstack/router-plugin": "^1.134.12",
+    "@tsconfig/vite-react": "^7.0.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react-swc": "^4.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
